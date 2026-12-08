@@ -163,7 +163,7 @@ module hyperbus_atomic_handler #(
     host_data_t compare_value;
     host_data_t alu_result;
     host_data_t preserved_data, write_data;
-    int unsigned byte_offset, operand_bytes, operand_bits;
+    logic [31:0] byte_offset, operand_bytes, operand_bits;
     logic alu_enable, alu_equal;
     logic alu_signed_less, alu_unsigned_less;
 
